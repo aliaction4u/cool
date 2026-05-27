@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>Food page</title>
+
+   <meta name = "viewport" content = "width=device-width,initial-scale=1.0">
+
+  <style>
+
+    body {
+
+      font-family: Arial;
+
+      margin: 0;
+
+      padding: 20px;
+
+      background: #f8f8f8;
+
+    }
+
+    h2 {
+
+      text-align: center;
+
+    }
+    lp{
+position: absolute;
+top: 43px;
+left:405px
+
+    }
+
+    .grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 15px;
+
+      margin-top: 20px;
+
+    }
+
+    .item {
+
+      background: white;
+
+      padding: 12px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+      text-align: center;
+
+    }
+
+    .price {
+
+      font-weight: bold;
+
+      margin: 5px 0;
+
+    }
+
+    button {
+
+      padding: 8px 12px;
+
+      border: none;
+
+      background: green;
+
+      color: white;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+    }
+
+    button:hover {
+
+      background: rgb(15, 58, 13);
+
+    }
+
+    /* mobile responsive */
+
+    @media (max-width: 768px) {
+
+      .grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+      }
+
+    }
+
+    @media (max-width: 480px) {
+
+      .grid {
+
+        grid-template-columns: repeat(1, 1fr);
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<h2> 🍽️ Food Menu</h2>
+<lp>
+<button onclick="jh()">About</button></lp>
+<script>
+  function jh(){
+    alert("Marka koobaad ku dhufo cuntada aad rabtid\n marka labaad dheh 'continue to payment'\nmarka saddaxaad telebirr taabo\nmarka afraad lambarka loo diraha koobiyeeso\nkadibna lacagta meesha ku qoran ebirr uugu dir lambarkii ad koobiyeesay\nkadibna transactionID ka soo koopiyee\n Transaction ID waa qoraalka ka soo muuqda ebirr da markaad lacag dirtid kaasoo ku bilowda https \nhadaba soo koobi karayso\nkadibna waxad past ku dhahda sheger pay\n ama qoraalka hoose ee ku qoran transaction ID")
+  }
+</script>
+
+<div class="grid">
+
+
+  <div class="item">
+
+   special omelette
+
+    <div class="price">260 ETB</div>
+
+    
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/3CBA1259'
+    ">
+   Pay 260 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    normal omelette
+
+    <div class="price">260 ETB</div>
+
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/3CBA1259'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+
+  <div class="item">
+
+    egg with meat
+
+    <div class="price">260 ETB</div>
+
+    
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/3CBA1259'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+
+
+
+  <div class="item">
+
+   egg with tuna
+
+    <div class="price">260 ETB</div>
+
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/3CBA1259'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+  
+  <div class="item">
+
+    egg sandwich
+
+    <div class="price">260 ETB</div>
+
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/3CBA1259'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+  
+  <div class="item">
+
+    tap sandwich
+
+    <div class="price">260 ETB</div>
+
+
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/3CBA1259'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   scrambled egg
+
+    <div class="price">260 ETB</div>
+
+
+    <button onclick="
+    window.location.href='https://pay.shegerpay.com/3CBA1259'
+    ">
+      
+      Pay 260 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  suqaar morning
+
+    <div class="price">380 ETB</div>
+
+  
+    <button onclick="
+    window.location.href=''
+    ">
+      
+      Pay 380 ETB</button>
+
+  </div>
+
+  <div class="item">
+  beans with tuna
+    <div class="price">270 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 270 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    special full
+
+    <div class="price">230 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 230 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   normal full 
+
+    <div class="price">190 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 190 ETB</button>
+
+  </div>
+
+  <div class="item">
+    kimis somali
+
+    <div class="price">230 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 230 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   tuna sandwich
+
+    <div class="price">260 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 260 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   extra honey
+
+    <div class="price">50 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 50 ETB</button>
+
+  </div>
+
+  <div class="item">
+   extra canjeero
+
+    <div class="price">60 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 60 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    extra dhabo heed
+
+    <div class="price">30 ETB</div>
+
+   
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 30 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   extra milk
+
+    <div class="price">20 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   extra coffee  
+
+    <div class="price">20 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    extra lipton
+
+    <div class="price">20 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    pizza box
+
+    <div class="price">60 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 60 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   hot cup
+
+    <div class="price">20 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   Juice cup
+    <div class="price">20 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 20 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   special mechiato
+
+    <div class="price">115 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 115 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   normal machiato
+
+    <div class="price">90 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+   
+    black machiato
+
+    <div class="price">90 ETB</div>
+
+   
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   withe machiato 
+
+    <div class="price">90 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   strong machiato
+
+    <div class="price">90 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    small machiato
+
+    <div class="price">90 ETB</div>
+
+  
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    double machiato
+    <div class="price">110 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 110 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  hot chocolate
+
+    <div class="price">110 ETB</div>
+
+  
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 110 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  cuppachino
+
+    <div class="price">110 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 110 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    coffeelate
+
+    <div class="price">90 ETB</div>
+
+   
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   double coffeelate
+
+    <div class="price">105 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 105 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   machiato & chocol
+
+    <div class="price">105 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 105 ETB</button>
+
+  </div>
+
+<div class="item">
+
+   black coffee
+
+    <div class="price">90 ETB</div>
+
+   
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  
+  <div class="item">
+
+    espresso
+
+    <div class="price">90 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+     tea with milk 
+
+    <div class="price">80 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 80 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   double tealate 
+
+    <div class="price">90 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 90 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  single tealate
+
+    <div class="price">80 ETB</div>
+
+ 
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 80 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   special mamus tea
+
+    <div class="price">100 ETB</div>
+
+  
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 100 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  special mamus single
+
+    <div class="price">80 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 80 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    shakti shaahi
+
+    <div class="price">105 ETB</div>
+
+    
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 105 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   maamuus milk tea
+
+    <div class="price">100 ETB</div>
+
+ 
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 100 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+ special shaah kildhi
+
+    <div class="price">50 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 50 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   lipton tea
+
+    <div class="price">40 ETB</div>
+
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 40 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+  double tea
+
+    <div class="price">60 ETB</div>
+
+ 
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 60 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    black tea
+
+    <div class="price">40 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 40 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+ shaahi laws 
+
+    <div class="price">105 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 105 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    Ginger tea
+
+    <div class="price">40 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 40 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+    Ginger with lemon
+
+    <div class="price">60 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 60 ETB</button>
+
+  </div>
+
+  <div class="item">
+
+   LEMON tea
+
+    <div class="price">40 ETB</div>
+
+    <button onclick="
+    window.location.href=''
+    ">
+      Pay 40 ETB</button>
+
+  </div>
+
+
+<div class="item">
+    Burger box
+    <div class="price">60 ETB</div>
+    <button onclick="window.location.href='https://pay.shegerpay.com/77DEF713'">Pay 60 ETB</button>
+</div>
+
+
+
+
+
+</body>
+
+</html>
+
